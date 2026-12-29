@@ -3,22 +3,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f4ed">
-  <meta name="description" content="A refined digital design concept for Evergreen Memorial, exploring care, dignity and remembrance.">
-  <title>Evergreen Memorial — A Design Concept</title>
+  <meta name="theme-color" content="#080808">
+  <meta name="description" content="Evergreen Memorial demo: funeral arrangements, memorial services and compassionate family support in Bloemfontein.">
+  <title>Evergreen Memorial | Funeral &amp; Memorial Care Demo</title>
   <link rel="icon" href="assets/evergreen-mark.svg" type="image/svg+xml">
   <style>
     :root {
-      color-scheme: light;
-      --ink: #1b2c25;
-      --forest: #243b31;
-      --forest-deep: #182820;
-      --sage: #748272;
-      --sage-light: #e8ebe3;
-      --cream: #f6f4ed;
-      --paper: #fffefa;
-      --gold: #c5a875;
-      --line: rgba(27, 44, 37, .16);
+      color-scheme: dark;
+      --ink: #f4efe4;
+      --forest: #171512;
+      --forest-deep: #080808;
+      --sage: #dfb94b;
+      --sage-light: #151311;
+      --cream: #0c0b0a;
+      --paper: #1b1916;
+      --gold: #e2b943;
+      --line: rgba(226, 185, 67, .28);
       --serif: "Iowan Old Style", "Palatino Linotype", "Book Antiqua", Georgia, serif;
       --sans: "Avenir Next", Avenir, "Segoe UI", Arial, sans-serif;
       --page-width: 1160px;
@@ -37,7 +37,7 @@
     a { color: inherit; text-decoration: none; }
     img { display: block; max-width: 100%; }
     button { font: inherit; }
-    ::selection { color: var(--ink); background: #ded0b2; }
+    ::selection { color: #080808; background: var(--gold); }
     .container { width: min(var(--page-width), calc(100% - 64px)); margin-inline: auto; }
     .eyebrow {
       display: inline-flex;
@@ -56,7 +56,7 @@
       font: 500 clamp(2.5rem, 5vw, 4.15rem)/1.08 var(--serif);
       letter-spacing: -.035em;
     }
-    .muted { color: #68746b; }
+    .muted { color: #b7b0a3; }
     .button {
       display: inline-flex;
       min-height: 50px;
@@ -72,10 +72,10 @@
       transition: color .2s ease, background .2s ease, border-color .2s ease, transform .2s ease;
     }
     .button:hover { transform: translateY(-2px); }
-    .button-gold { color: var(--ink); background: var(--gold); }
-    .button-gold:hover { background: #d4bb8e; }
-    .button-line { color: #fff; border-color: rgba(255,255,255,.5); }
-    .button-line:hover { color: var(--ink); background: #fff; border-color: #fff; }
+    .button-gold { color: #080808; background: var(--gold); }
+    .button-gold:hover { background: #f0cb62; }
+    .button-line { color: #fff; border-color: rgba(226,185,67,.8); }
+    .button-line:hover { color: #080808; background: var(--gold); border-color: var(--gold); }
     .button-dark { color: white; background: var(--forest); }
     .button-dark:hover { background: var(--forest-deep); }
     .arrow { font-size: 16px; line-height: 1; transition: transform .2s ease; }
@@ -112,7 +112,7 @@
       text-transform: uppercase;
       transition: background .2s ease, color .2s ease;
     }
-    .nav-cta:hover { color: var(--ink); background: var(--gold); }
+    .nav-cta:hover { color: #080808; background: var(--gold); }
     .menu-toggle { display: none; }
 
     .hero {
@@ -128,21 +128,21 @@
       position: absolute;
       inset: 0;
       background:
-        linear-gradient(90deg, rgba(17,31,24,.86) 0%, rgba(17,31,24,.58) 52%, rgba(17,31,24,.12) 100%),
-        linear-gradient(0deg, rgba(17,31,24,.3), transparent 48%),
-        url("assets/dawn-landscape.svg") center 48% / cover;
+        linear-gradient(90deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.68) 52%, rgba(0,0,0,.24) 100%),
+        linear-gradient(0deg, rgba(0,0,0,.45), transparent 48%),
+        url("assets/memorial-garden.jpg") center 52% / cover;
       content: "";
       transform: scale(1.01);
     }
     .hero-inner { position: relative; z-index: 1; padding-top: 84px; }
-    .hero .eyebrow { color: #dfc999; }
+    .hero .eyebrow { color: var(--gold); }
     .hero h1 {
       max-width: 780px;
       margin: 23px 0 20px;
       font: 500 clamp(3.65rem, 8.2vw, 7.4rem)/.99 var(--serif);
       letter-spacing: -.05em;
     }
-    .hero h1 span { color: #e1c995; font-style: italic; }
+    .hero h1 span { color: var(--gold); font-style: italic; }
     .hero-copy { max-width: 465px; color: rgba(255,255,255,.8); font-size: 15px; }
     .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 30px; }
     .hero-note {
@@ -152,7 +152,7 @@
       display: flex;
       align-items: center;
       gap: 12px;
-      color: rgba(255,255,255,.8);
+      color: var(--gold);
       font-size: 10px;
       letter-spacing: .13em;
       text-transform: uppercase;
@@ -163,7 +163,7 @@
     .intro-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(55px, 10vw, 135px); }
     .intro-copy { max-width: 500px; }
     .intro-copy .display { max-width: 490px; }
-    .intro-copy p { margin: 0 0 16px; color: #68746b; }
+    .intro-copy p { margin: 0 0 16px; color: #c2bcae; }
     .text-link {
       display: inline-flex;
       align-items: center;
@@ -176,12 +176,12 @@
       letter-spacing: .13em;
       text-transform: uppercase;
     }
-    .text-link .arrow { color: #a58a5d; }
+    .text-link .arrow { color: var(--gold); }
     .intro-visual { position: relative; padding: 0 0 32px 32px; }
     .intro-visual::before {
       position: absolute;
       inset: 32px 0 0 0;
-      border: 1px solid #d2c6ad;
+      border: 1px solid var(--gold);
       content: "";
     }
     .intro-visual img { position: relative; width: 100%; height: 435px; object-fit: cover; }
@@ -192,49 +192,53 @@
       width: 210px;
       padding: 20px 22px;
       color: white;
-      background: var(--forest);
-      font: 20px/1.25 var(--serif);
+      border-left: 2px solid var(--gold);
+      background: #080808;
+      color: var(--gold);
+      font: 16px/1.3 var(--serif);
     }
 
     .services { padding: 110px 0 120px; background: var(--sage-light); }
     .section-heading { display: flex; align-items: end; justify-content: space-between; gap: 30px; margin-bottom: 43px; }
     .section-heading .display { max-width: 540px; margin-bottom: 0; font-size: clamp(2.5rem, 4.6vw, 3.7rem); }
-    .section-heading p { max-width: 310px; margin: 0 0 5px; color: #68746b; font-size: 13px; }
+    .section-heading p { max-width: 310px; margin: 0 0 5px; color: #b7b0a3; font-size: 13px; }
     .service-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
     .service-card { min-width: 0; background: var(--paper); }
     .service-image { position: relative; overflow: hidden; }
-    .service-image::after { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(24,40,32,.23), transparent 55%); content: ""; }
+    .service-image::after { position: absolute; inset: 0; background: linear-gradient(0deg, rgba(0,0,0,.75), transparent 65%); content: ""; pointer-events: none; }
     .service-image img { width: 100%; height: 218px; object-fit: cover; transition: transform .5s ease; }
     .service-card:hover .service-image img { transform: scale(1.035); }
+    .image-caption { position: absolute; z-index: 1; right: 12px; bottom: 10px; left: 12px; color: #f4efe4; font-size: 10px; font-weight: 600; letter-spacing: .06em; text-shadow: 0 1px 5px #000; }
     .service-body { padding: 25px 25px 27px; }
-    .service-index { color: #a88d60; font: 16px var(--serif); }
+    .service-index { color: var(--gold); font: 16px var(--serif); }
     .service-body h3 { margin: 10px 0 8px; font: 500 24px/1.2 var(--serif); }
-    .service-body p { min-height: 52px; margin: 0; color: #68746b; font-size: 13px; line-height: 1.65; }
+    .service-body p { min-height: 52px; margin: 0; color: #c2bcae; font-size: 13px; line-height: 1.65; }
 
-    .promise { padding: 116px 0; color: white; background: var(--forest); }
+    .promise { padding: 116px 0; color: white; background: #11100e; }
     .promise-grid { display: grid; grid-template-columns: 1fr 1fr; align-items: center; gap: clamp(55px, 9vw, 115px); }
     .promise-copy { max-width: 500px; }
-    .promise .eyebrow { color: #dfc999; }
+    .promise .eyebrow { color: var(--gold); }
     .promise .display { margin-top: 19px; }
     .promise-copy > p { max-width: 450px; color: rgba(255,255,255,.7); }
     .qualities { display: grid; grid-template-columns: 1fr 1fr; gap: 23px 28px; margin-top: 38px; }
     .quality { padding-top: 14px; border-top: 1px solid rgba(255,255,255,.27); }
-    .quality strong { display: block; color: #dfc999; font: 500 19px var(--serif); }
+    .quality strong { display: block; color: var(--gold); font: 500 19px var(--serif); }
     .quality span { color: rgba(255,255,255,.68); font-size: 11px; }
     .promise-image { position: relative; }
-    .promise-image::before { position: absolute; inset: -16px 16px 16px -16px; border: 1px solid rgba(223,201,153,.62); content: ""; }
+    .promise-image::before { position: absolute; inset: -16px 16px 16px -16px; border: 1px solid rgba(226,185,67,.8); content: ""; }
     .promise-image img { position: relative; width: 100%; height: 450px; object-fit: cover; }
+    .promise-caption { position: absolute; z-index: 1; right: 12px; bottom: 12px; left: 12px; color: #fff; font-size: 11px; text-shadow: 0 1px 6px #000; }
 
     .steps-section { padding: 112px 0 120px; }
     .steps-heading { max-width: 660px; margin: 0 auto 55px; text-align: center; }
     .steps-heading .eyebrow { justify-content: center; }
     .steps-heading .display { margin-bottom: 13px; font-size: clamp(2.5rem, 4.6vw, 3.7rem); }
-    .steps-heading p { margin: 0; color: #68746b; }
+    .steps-heading p { margin: 0; color: #b7b0a3; }
     .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 38px; }
     .step { padding-top: 19px; border-top: 1px solid var(--line); }
-    .step-number { color: #ad946a; font: 29px var(--serif); }
+    .step-number { color: var(--gold); font: 29px var(--serif); }
     .step h3 { margin: 12px 0 6px; font: 500 23px var(--serif); }
-    .step p { max-width: 300px; margin: 0; color: #68746b; font-size: 13px; }
+    .step p { max-width: 300px; margin: 0; color: #b7b0a3; font-size: 13px; }
 
     .contact-section { padding: 0 0 90px; }
     .contact-panel {
@@ -253,25 +257,25 @@
       bottom: -125px;
       width: 360px;
       aspect-ratio: 1;
-      border: 1px solid rgba(197,168,117,.23);
+      border: 1px solid rgba(226,185,67,.23);
       border-radius: 50%;
-      box-shadow: 0 0 0 35px rgba(197,168,117,.04), 0 0 0 70px rgba(197,168,117,.035);
+      box-shadow: 0 0 0 35px rgba(226,185,67,.07), 0 0 0 70px rgba(226,185,67,.04);
       content: "";
       pointer-events: none;
     }
     .contact-copy { position: relative; z-index: 1; }
-    .contact-copy .eyebrow { color: #dfc999; }
+    .contact-copy .eyebrow { color: var(--gold); }
     .contact-copy .display { max-width: 540px; margin: 16px 0 12px; font-size: clamp(2.7rem, 4.5vw, 3.8rem); }
     .contact-copy p { max-width: 430px; margin: 0 0 24px; color: rgba(255,255,255,.7); }
     .contact-details { position: relative; z-index: 1; align-self: center; padding-left: 38px; border-left: 1px solid rgba(255,255,255,.25); }
     .detail + .detail { margin-top: 20px; }
-    .detail-label { display: block; margin-bottom: 3px; color: #dfc999; font-size: 9px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
+    .detail-label { display: block; margin-bottom: 3px; color: var(--gold); font-size: 9px; font-weight: 700; letter-spacing: .15em; text-transform: uppercase; }
     .detail-value { overflow-wrap: anywhere; font-size: 13px; }
-    .detail-value a:hover { color: #dfc999; }
+    .detail-value a:hover { color: var(--gold); }
 
-    .site-footer { padding: 22px 0; color: #c4cec7; background: #111e18; font-size: 10px; }
+    .site-footer { padding: 22px 0; color: #d4cbb9; background: #050505; font-size: 10px; border-top: 1px solid rgba(226,185,67,.25); }
     .footer-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px; }
-    .footer-note { color: #8e9a91; }
+    .footer-note { color: #b7b0a3; }
     .footer-brand { display: flex; align-items: center; gap: 9px; }
     .footer-brand .brand-mark { width: 25px; font-size: 16px; }
     .footer-brand span:last-child { font-size: 9px; font-weight: 700; letter-spacing: .13em; }
@@ -337,9 +341,9 @@
       .hero { min-height: 680px; min-height: 90svh; }
       .hero::before {
         background:
-          linear-gradient(90deg, rgba(17,31,24,.82), rgba(17,31,24,.4)),
-          linear-gradient(0deg, rgba(17,31,24,.4), transparent 65%),
-          url("assets/dawn-landscape.svg") 58% center / cover;
+        linear-gradient(90deg, rgba(0,0,0,.88), rgba(0,0,0,.55)),
+        linear-gradient(0deg, rgba(0,0,0,.52), transparent 65%),
+        url("assets/memorial-garden.jpg") 58% center / cover;
       }
       .hero-inner { padding-top: 60px; }
       .hero h1 { font-size: clamp(3.6rem, 17vw, 5.2rem); }
@@ -408,7 +412,7 @@
   <main id="top">
     <section class="hero" aria-labelledby="hero-title">
       <div class="container hero-inner">
-        <div class="eyebrow">Fictional design concept · Compassion · Dignity · Support</div>
+        <div class="eyebrow">Evergreen Memorial demo · Compassion · Dignity · Support</div>
         <h1 id="hero-title">A life remembered.<br><span>A family held.</span></h1>
         <p class="hero-copy">When words are hard to find, you deserve a caring team to guide you with understanding, respect and thoughtful attention.</p>
         <div class="hero-actions">
@@ -416,7 +420,7 @@
           <a class="button button-line" href="#services">Explore our services</a>
         </div>
       </div>
-      <div class="hero-note">Here for you, through every step</div>
+      <div class="hero-note">Illustrative memorial garden · Bloemfontein demo</div>
     </section>
 
     <section class="intro container" id="about">
@@ -429,8 +433,8 @@
           <a class="text-link" href="#contact">Meet us where you are <span class="arrow" aria-hidden="true">→</span></a>
         </div>
         <div class="intro-visual">
-          <img src="assets/quiet-flowers.svg" alt="Illustration of soft white flowers arranged with care">
-          <div class="photo-caption">Here for you,<br>always.</div>
+          <img src="assets/tribute-flowers.jpg" alt="White lilies and roses arranged with greenery as a memorial tribute">
+          <div class="photo-caption">White lilies and roses · A floral tribute</div>
         </div>
       </div>
     </section>
@@ -446,15 +450,21 @@
         </div>
         <div class="service-grid">
           <article class="service-card">
-            <div class="service-image"><img src="assets/quiet-flowers.svg" alt="Illustration of carefully arranged flowers" loading="lazy"></div>
+            <div class="service-image">
+              <img src="assets/funeral-hearse.jpg" alt="Black funeral hearse, shown as an example of funeral transportation" loading="lazy">
+              <span class="image-caption">Funeral transportation · example vehicle</span>
+            </div>
             <div class="service-body">
               <span class="service-index">01</span>
               <h3>Funeral arrangements</h3>
-              <p>Talk through the arrangements, timing and personal details for a respectful farewell that reflects your family's wishes.</p>
+              <p>Talk through arrangements, transportation, timing and personal details for a respectful farewell that reflects your family's wishes.</p>
             </div>
           </article>
           <article class="service-card">
-            <div class="service-image"><img src="assets/gathering.svg" alt="Illustration of a peaceful gathering space" loading="lazy"></div>
+            <div class="service-image">
+              <img src="assets/memorial-chapel.jpg" alt="Memorial chapel prepared with flowers and seating for a service" loading="lazy">
+                  <span class="image-caption">Memorial chapel · illustrative venue, not Evergreen premises</span>
+            </div>
             <div class="service-body">
               <span class="service-index">02</span>
               <h3>Memorial services</h3>
@@ -462,7 +472,10 @@
             </div>
           </article>
           <article class="service-card">
-            <div class="service-image"><img src="assets/open-meadow.svg" alt="Illustration of soft morning light over a peaceful landscape" loading="lazy"></div>
+            <div class="service-image">
+              <img src="assets/memorial-reception.jpg" alt="Funeral home reception area with flowers and a chandelier" loading="lazy">
+                  <span class="image-caption">Reception area · illustrative reference, not Evergreen premises</span>
+            </div>
             <div class="service-body">
               <span class="service-index">03</span>
               <h3>Family guidance</h3>
@@ -487,7 +500,8 @@
           </div>
         </div>
         <div class="promise-image">
-          <img src="assets/open-meadow.svg" alt="Illustration of a tranquil green landscape in warm evening light" loading="lazy">
+          <img src="assets/memorial-garden.jpg" alt="Landscaped memorial garden with headstones and a winding path" loading="lazy">
+          <span class="promise-caption">Illustrative photo · not an Evergreen location</span>
         </div>
       </div>
     </section>
@@ -524,23 +538,23 @@
         <div class="contact-copy">
           <div class="eyebrow">A concept, made with care</div>
           <h2 class="display">A thoughtful welcome for life's hardest moments.</h2>
-          <p>Contact Evergreen Memorial about funeral arrangements, memorial services or family support. The phone number and email below are demo placeholders and must be replaced with verified business contact details before this site is used by clients.</p>
+          <p>Contact Evergreen Memorial about funeral arrangements, memorial services or family support. The phone number and email below are fictional demo details for this design only; they do not reach a real service.</p>
           <div class="hero-actions">
-            <a class="button button-gold" href="tel:+27510000000">Call 051 000 0000 <span class="arrow" aria-hidden="true">→</span></a>
-            <a class="button button-line" href="mailto:hello@evergreenmemorial.example">Email our team</a>
+            <a class="button button-gold" href="tel:+27510000000">Call demo number: 051 000 0000 <span class="arrow" aria-hidden="true">→</span></a>
+            <a class="button button-line" href="mailto:hello@evergreenmemorial.example">Email demo address</a>
           </div>
         </div>
         <div class="contact-details">
           <div class="detail">
-            <span class="detail-label">Telephone · demo placeholder</span>
+            <span class="detail-label">Fictional demo telephone</span>
             <div class="detail-value"><a href="tel:+27510000000">051 000 0000</a></div>
           </div>
           <div class="detail">
-            <span class="detail-label">Email · demo placeholder</span>
+            <span class="detail-label">Fictional demo email</span>
             <div class="detail-value"><a href="mailto:hello@evergreenmemorial.example">hello@evergreenmemorial.example</a></div>
           </div>
           <div class="detail">
-            <span class="detail-label">Service area</span>
+            <span class="detail-label">Demo service area</span>
             <div class="detail-value">Bloemfontein, Free State</div>
           </div>
         </div>
@@ -554,7 +568,7 @@
         <span class="brand-mark" aria-hidden="true">E</span><span>EVERGREEN MEMORIAL</span>
       </a>
       <span>© 2026 Evergreen Memorial. All rights reserved.</span>
-      <span class="footer-note">Contact details shown are placeholders and are not monitored.</span>
+      <span class="footer-note">Fictional demo · contact details are examples only and are not monitored.</span>
     </div>
   </footer>
   <script>
